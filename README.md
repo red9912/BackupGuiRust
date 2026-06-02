@@ -1,15 +1,4 @@
-# PdS Project 2.1: Emergency Backup
-
-
-
-
-## Team Members
-- s324114: FedericoMorro
-- s319526: RedonKarakaci
-- s323221: RedbHarry
-- s303280: manarrre
-
-
+# RUST Emergency Backup
 
 # Deployment
 
