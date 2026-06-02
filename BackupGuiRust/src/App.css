@@ -1,0 +1,297 @@
+body {
+  background-color: #212121;
+  padding: 20px;
+}
+
+.mt-5 {
+  margin: 0 !important;
+}
+
+.form-check-label {
+  color: white; /* O il colore che preferisci */
+}
+
+.form-check-input {
+  margin-top: 0em;
+}
+
+.custom-label {
+  color: white; /* O il colore che preferisci */
+}
+
+.col1Pers {
+  margin-left: 0;
+  padding-left: 0;
+}
+
+.col2Pers {
+  padding-right: 10px;
+}
+
+.Mycont {
+  margin-top: 20px;
+  padding: 0;
+}
+
+.title {
+  color: white;
+  margin-bottom: 20px;
+}
+
+.buttonp {
+  font-size: 11pt;
+}
+
+.center-container {
+  display: flex;
+  justify-content: center; /* Per la centratura orizzontale */
+}
+
+.dark-list-group .list-group-item {
+  background-color: #343a40; /* Scuro */
+  color: white; /* Testo bianco */
+  border: none;
+}
+
+.dark-list-group {
+  border-top-right-radius: 0%;
+  border-bottom-right-radius: 0%;
+}
+
+.dark-list-group .list-group-item:hover {
+  background-color: #495057; /* Colore hover */
+  border: none;
+}
+
+.scrollable-list-group {
+  max-height: 250px; /* Imposta l'altezza fissa desiderata */
+  overflow-y: auto;  /* Rende scrollabile la lista */
+  border-radius: 0.5rem; /* Arrotonda i bordi */
+}
+
+/* Personalizzazione della barra di scorrimento */
+.scrollable-list-group::-webkit-scrollbar {
+  width: 6px; /* Larghezza della barra di scorrimento */
+}
+
+.scrollable-list-group::-webkit-scrollbar-thumb {
+  background-color: #6c757d; /* Colore del "thumb" (la parte che scorre) */
+  border-radius: 10px; /* Arrotondamento del thumb */
+}
+
+.scrollable-list-group::-webkit-scrollbar-track {
+  background-color: #343a40; /* Colore del track (sfondo della barra di scorrimento) */
+}
+
+.delete-button {
+  background: none; /* Rimuove lo sfondo */
+  color: #dc3545; /* Testo rosso */
+  border: none; /* Rimuove il bordo */
+  padding: 0; /* Rimuove il padding */
+}
+
+.list-group-item-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.left {
+  flex: 1;
+  text-align: left;
+}
+
+.right {
+  text-align: right;
+}
+
+.labOutput {
+  margin-left: 0 !important;
+  padding-left: 0;
+  margin-top: 20px;
+  color: white;
+}
+
+.textboxDestination {
+  background-color: #d1d1d1 !important;
+  border: none;
+}
+
+.icon {
+  color: #dc3545;
+}
+
+/* icona dest */
+.textDest-wrapper {
+  display: flex;
+  align-items: center; /* Allinea verticalmente l'icona e il testo */
+  position: relative;
+  width: 100%;
+}
+
+.textDest {
+  flex: 1;
+  padding-right: 40px; /* Spazio per l'icona */
+  box-sizing: border-box;
+  background-color: #d1d1d1; /* Colore di sfondo del campo di input */
+  border: none; /* Rimuove il bordo */
+  color: #000; /* Colore del testo del campo di input */
+}
+
+.trash-icon {
+  position: absolute;
+  right: 5px; /* Posizione dell'icona a destra */
+  cursor: pointer;
+  font-size: 1.25rem; /* Dimensione dell'icona */
+  color: #dc3545; /* Colore dell'icona */
+  z-index: 1; /* Assicura che l'icona sia sopra al testo */
+  padding-bottom: 9px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem; /* Spazio tra gli elementi */
+  margin-bottom: 22px;
+}
+
+.form-grid .form-check {
+  display: flex;
+  align-items: center;
+}
+
+.custom-form-check .form-check-label {
+  margin-left: 10px; /* Aggiungi il margine che preferisci */
+}
+
+.destinationPath {
+  margin-top: 20px;
+}
+
+.buttonp2 {
+  margin-top: 20px;
+}
+
+.lang {
+  text-align: right;
+}
+
+.firstRow {
+  margin-bottom: 20px;
+}
+
+.saveResetButtons {
+  margin-top: 60px;
+  text-align: right;
+}
+
+.save {
+  width: 6rem;
+}
+
+.reset {
+  width: 6rem;
+  margin-right: 0.4rem;
+}
+
+.listaPath {
+  background-color: #343a40;
+  height: 250px !important;
+}
+
+.list-group-item-flex .left {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  width: 80%; /* Adjust as needed */
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.list-group-item-flex .right {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.custom-form-grid {
+  margin-bottom: 66px; 
+}
+
+.other-section {
+  margin-top: 15px;
+}
+
+/* Colori e stili per i controlli disabilitati */
+.disabled-textbox {
+  background-color: #e9ecef; /* Colore di sfondo disabilitato */
+  border: 1px solid #6c757d; /* Bordi per indicare disabilitato */
+  color: #6c757d; /* Colore del testo disabilitato */
+  cursor: not-allowed;
+  opacity: 0.6; /* Aggiunge trasparenza per far capire che è disabilitato */
+}
+
+.disabled-form-group .custom-label,
+.disabled-form-group .form-control {
+  color: #6c757d; /* Colore del testo disabilitato */
+}
+
+.disabled-form-group .form-control {
+  background-color: #e9ecef; /* Colore di sfondo disabilitato */
+  cursor: not-allowed;
+  opacity: 0.6; /* Aggiunge trasparenza per far capire che è disabilitato */
+}
+
+/* Stato disabilitato di desired_ext quando all è attivo */
+.disabled-form-group.all-active .custom-label {
+  color: #6c757d; /* Colore del testo quando all è attivo */
+}
+
+.disabled-form-group.all-active .form-control {
+  background-color: #e9ecef; /* Colore di sfondo quando all è attivo */
+  color: #6c757d; /* Colore del testo quando all è attivo */
+  cursor: not-allowed;
+  opacity: 0.6; /* Aggiunge trasparenza per far capire che è disabilitato */
+}
+
+/* Stato attivo di desired_ext quando all è attivo */
+.custom-form-group.all-active .custom-label {
+  color: #6c757d; /* Colore del testo quando all è attivo */
+}
+
+.custom-form-group.all-active .form-control {
+  background-color: #e9ecef; /* Colore di sfondo quando all è attivo */
+  color: #6c757d; /* Colore del testo quando all è attivo */
+  cursor: not-allowed;
+  opacity: 0.6; /* Aggiunge trasparenza per far capire che è disabilitato */
+}
+
+
+.pulsanteInfo {
+  margin-left: 10px;
+}
+
+.selected {
+  background-color: #535354 !important;
+}
+
+.destinazioneColore {
+  color: #343a40;
+}
+
+.nopath {
+  color: white;
+  padding: 10px;
+}
+
+.lastRow {
+  margin-top: 20px;
+  padding-right: 0;
+}
+
+.lastCol {
+  padding-right: 0;
+}
+
+.textDest {
+  margin-bottom: 10px;
+}

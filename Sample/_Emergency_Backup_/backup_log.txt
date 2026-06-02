@@ -1,0 +1,236 @@
+################################################################################
+#                                                                              #
+#                               EMERGENCY BACKUP                               #
+#                                                                              #
+#   Provided by: FedericoMorro, RedbHarry, manarrre, RedonKarakaci (GitHub)    #
+################################################################################
+
+Completed: Mon, 2 Sep 2024 23:52:16 +0200
+Sources: 5 processed, out of 5 specified
+Threadpool: 5 thread(s) created (16 CPU(s) detected)
+
+
+Statistics: 2.66 GB copied, 9829 files, 2186 directories
+Total time: 7.856s
+CPU time: 2.172s
+Average transfer rate: 406.29 MB/s
+
+Overall, backup completed successfully!
+
+
+
+################################################################################
+#                              ADDITIONAL DETAILS                              #
+################################################################################
+
+
+         Threadpool Workers Times         
+------------------------------------------
+  WORKER #   |   TOT TIME   |   CPU TIME  
+------------------------------------------
+     0       |       0.013s |       0.000s
+     1       |       7.854s |       1.719s
+     2       |       0.035s |       0.031s
+     3       |       2.217s |       0.422s
+     4       |       0.001s |       0.000s
+
+
+################################################################################
+
+
+Source #1: C:\Users\sixpointspls\Desktop\Group9\Main\voice_audios
+Destination: E:\_Emergency_Backup_\Source_1
+
+             Files Statistics             
+------------------------------------------
+ EXTENSION   |   FILE CNT   |     SIZE    
+------------------------------------------
+               << Audio >>                
+mp3          |           18 |      1.13 MB
+------------------------------------------
+   TOTAL     |           18 |      1.13 MB
+
+  SKIPPED    |            2 |     64.86 KB
+
+Directories created: 2 (Skipped: 0)
+Total time: 0.013s
+CPU time: 0.000s
+Average transfer rate: 88.40 MB/s
+
+Backup completed successfully!
+
+
+################################################################################
+
+
+Source #2: C:\Users\sixpointspls\Desktop\Group9\BackupGuiRust
+Destination: E:\_Emergency_Backup_\Source_2
+
+             Files Statistics             
+------------------------------------------
+ EXTENSION   |   FILE CNT   |     SIZE    
+------------------------------------------
+              << Archive >>               
+exp          |           43 |     46.52 KB
+------------------------------------------
+               << Audio >>                
+mp3          |           36 |      1.73 MB
+------------------------------------------
+                << Code >>                
+No_ext       |         2371 |     76.72 KB
+bin          |           21 |     44.29 MB
+css          |            3 |    214.62 KB
+d            |          991 |      2.91 MB
+exe          |          185 |    162.28 MB
+html         |           17 |      2.82 KB
+js           |           17 |   1032.12 KB
+lib          |           69 |      3.04 MB
+md           |            1 |    364.00 B 
+msi          |            2 |      8.45 MB
+o            |          529 |    199.34 MB
+pdb          |          227 |    517.12 MB
+woff         |            8 |    508.29 KB
+------------------------------------------
+               << Image >>                
+icns         |            1 |    225.35 KB
+ico          |            6 |     59.97 KB
+png          |           17 |    217.97 KB
+svg          |           12 |    531.37 KB
+------------------------------------------
+               << Other >>                
+dll          |           52 |     81.39 MB
+lock         |            8 |     99.86 KB
+ttf          |            6 |    209.67 KB
+------------------------------------------
+            << No category >>             
+TAG          |            1 |    177.00 B 
+a            |            2 |     82.98 KB
+eot          |            6 |    210.24 KB
+jsx          |            8 |     29.77 KB
+ll           |           15 |      7.98 KB
+nsh          |            1 |      4.87 KB
+nsi          |            1 |     41.34 KB
+rc           |            4 |      3.17 KB
+rlib         |          681 |   1116.99 MB
+rmeta        |          845 |    723.99 MB
+rs           |           30 |      8.40 MB
+timestamp    |         1082 |     43.28 KB
+toml         |            1 |    698.00 B 
+wixobj       |            1 |     26.62 KB
+wixpdb       |            1 |    433.55 KB
+woff2        |            8 |    395.48 KB
+wxl          |            1 |    633.00 B 
+wxs          |            1 |      7.63 KB
+------------------------------------------
+   TOTAL     |         7311 |      2.39 GB
+
+  SKIPPED    |         1091 |    545.32 KB
+
+Directories created: 1442 (Skipped: 2)
+Total time: 7.854s
+CPU time: 1.719s
+Average transfer rate: 365.88 MB/s
+
+Backup completed successfully!
+
+
+################################################################################
+
+
+Source #3: C:\Users\sixpointspls\Desktop\Group9\Builds
+Destination: E:\_Emergency_Backup_\Source_3
+
+             Files Statistics             
+------------------------------------------
+ EXTENSION   |   FILE CNT   |     SIZE    
+------------------------------------------
+               << Audio >>                
+mp3          |           40 |      2.37 MB
+------------------------------------------
+                << Code >>                
+bat          |            1 |    168.00 B 
+json         |            2 |      6.55 KB
+md           |            2 |    794.00 B 
+------------------------------------------
+               << Image >>                
+ico          |            2 |     46.32 KB
+png          |            2 |     80.69 KB
+------------------------------------------
+   TOTAL     |           49 |      2.48 MB
+
+  SKIPPED    |            4 |     29.73 MB
+
+Directories created: 10 (Skipped: 0)
+Total time: 0.035s
+CPU time: 0.031s
+Average transfer rate: 71.46 MB/s
+
+Backup completed successfully!
+
+
+################################################################################
+
+
+Source #4: C:\Users\sixpointspls\Desktop\Group9\Main
+Destination: E:\_Emergency_Backup_\Source_4
+
+             Files Statistics             
+------------------------------------------
+ EXTENSION   |   FILE CNT   |     SIZE    
+------------------------------------------
+               << Audio >>                
+mp3          |           20 |      1.18 MB
+------------------------------------------
+                << Code >>                
+No_ext       |         1124 |     29.06 KB
+bat          |            1 |    168.00 B 
+bin          |           18 |     46.13 MB
+d            |          436 |      1.20 MB
+exe          |          134 |     62.11 MB
+json         |          497 |    211.32 KB
+lib          |           22 |     48.77 KB
+o            |           12 |     29.47 KB
+pdb          |          156 |    178.94 MB
+------------------------------------------
+               << Other >>                
+dll          |           22 |     24.44 MB
+lock         |            7 |    106.58 KB
+------------------------------------------
+            << No category >>             
+toml         |            1 |    951.00 B 
+------------------------------------------
+   TOTAL     |         2450 |    314.36 MB
+
+  SKIPPED    |         1094 |    728.66 MB
+
+Directories created: 732 (Skipped: 0)
+Total time: 2.217s
+CPU time: 0.422s
+Average transfer rate: 141.79 MB/s
+
+Backup completed successfully!
+
+
+################################################################################
+
+
+Source #5: C:\Users\sixpointspls\Desktop\Group9\Main\cat_ext.json
+Destination: E:\_Emergency_Backup_\Source_5
+
+             Files Statistics             
+------------------------------------------
+ EXTENSION   |   FILE CNT   |     SIZE    
+------------------------------------------
+                << Code >>                
+json         |            1 |      3.27 KB
+------------------------------------------
+   TOTAL     |            1 |      3.27 KB
+
+  SKIPPED    |            0 |      0.00 B 
+
+Directories created: 0 (Skipped: 0)
+Total time: 0.001s
+CPU time: 0.000s
+Average transfer rate: 2.57 MB/s
+
+Backup completed successfully!

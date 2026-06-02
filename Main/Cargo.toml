@@ -1,0 +1,38 @@
+[package]
+name = "main_emergency-backup"
+version = "1.0.0"
+edition = "2021"
+
+[dependencies]
+chrono = "0.4.38"
+debug_print = "1.0.0"
+sysinfo = "0.30.12"
+rodio = "0.19.0"
+serde = { version = "1.0.204", features = ["derive"] }
+serde_json = "1.0.120"
+display-info = "0.5.1"
+rdev = "0.5.3"
+structopt = "0.3.26"
+rand = "0.8.5"
+winit = "0.30.4"
+eframe = "0.28.1"
+image={ version="0.25.2", default-features = false, features = ["png"] }
+mki = "0.2.3"
+
+[target.'cfg(target_os = "linux")'.dependencies]
+auto-launch = "0.5.0"
+rpassword = "7.3.1"
+libc = "0.2.158"
+zeroize = "1.8.1"
+
+[target.'cfg(target_os = "windows")'.dependencies]
+mslnk = "0.1.8"
+windows = { version = "0.56.0", features = ["Win32", "Win32_UI", "Win32_UI_WindowsAndMessaging"] }
+winapi = { version = "0.3.9", features = ["processthreadsapi","minwinbase"] }
+
+[target.'cfg(target_os = "windows")'.build-dependencies]
+winresource = "0.1.17"
+
+[features]
+default = []
+wayland = []
